@@ -1,118 +1,157 @@
-
-<b>ReactJS-Spring-Boot-Full-Stack-App</b>
+<b>🚀 SkillConnect – Full Stack Hobby & Business Platform</b>
 <hr>
 
-This project consists of two applications: one is a Spring Boot Rest API
-called spring-backend and another is a ReactJS application called
-react-frontend.
+SkillConnect is a full-stack web application designed to connect users with hobby-based services and small businesses in the Arts, Entertainment, and Recreation domain.
 
-Service-oriented platform focusing on establishing and maintaining
-connections between consumers and small businesses in the The Arts,
-Entertainment, and Recreation sector.
+The platform allows users to explore hobbies, businesses to create and manage offers, and admins to control platform activities.
 
-Click [here](https://www.hobbie.ch) to view the application.
-This application is subject to Copyright.
-
-<b>Applications</b>
 <hr>
 
- <b> - spring-backend</b>
-
-Spring Boot Web Java backend application that exposes a REST API to
-manage hobbies. Its secured endpoints can just be accessed if an access
-token (JWT) is provided.
-
-spring-backend stores its data in a MySql database.
-
-spring-backend has the following endpoints
-
-
-<b>-react-frontend</b>
-
-ReactJS frontend application where users can find and save hobbies and businesses can manage offers. In order to access the application, user / business must login using his/her username and password.  All the requests coming from react-frontend to secured endpoints in spring-backend have a access token (JWT) that is generated when user / business logs in.
-
-react-frontend uses Semantic UI React as CSS-styled framework.
-
-<b>Prerequisites</b>
+<b>🧩 Applications</b>
 <hr>
 
--Java 11+
+<b>🔹 spring-backend</b>
 
--npm
+Spring Boot-based backend application that exposes REST APIs to manage users, hobbies, businesses, and offers.
 
--JWT 
+- Secured using JWT authentication
+- Role-based access (User / Business / Admin)
+- Uses PostgreSQL/MySQL database
+- Includes Swagger for API documentation
 
-<b>Set up</b>
+---
 
-<hr></hr>
+<b>🔹 react-frontend</b>
+
+ReactJS frontend application that provides an interactive UI for users and businesses.
+
+- Users can explore hobbies and services  
+- Businesses can manage offers  
+- Admin panel for platform control  
+- Uses Semantic UI React for styling  
+- Communicates with backend via REST APIs using JWT authentication  
+
+---
+
+<b>✨ Features</b>
+<hr>
+
+<b>🔐 Authentication & Security</b>
+- JWT-based authentication
+- Secure API access
+- Role-based authorization
+
+<b>👤 User Features</b>
+- User registration & login
+- Browse hobbies and services
+
+<b>🏢 Business Features</b>
+- Business registration
+- Create and manage offers
+
+<b>🛠️ Admin Features (Added by Me)</b>
+- Admin signup & login
+- Manage platform data (users, hobbies, businesses)
+
+<b>🎟️ Coupon System (Added by Me)</b>
+- Create and manage coupons
+- Apply discounts to offers
+- Integrated across backend and frontend
+
+---
+
+<b>⚙️ Prerequisites</b>
+<hr>
+
+- Java 11+
+- Node.js & npm
+- Docker & Docker Compose
+
+---
+
+<b>⚙️ Setup</b>
+<hr>
 
 Clone the repository:
 
-<pre>git clone https://github.com/purshink/ReactJS-Spring-Boot-Full-Stack-App.git</pre>
+<pre>git clone https://github.com/YOUR_USERNAME/SkillConnect.git</pre>
 
-Navigate to the newly created folder:
+Navigate to the project:
 
-<pre>cd  ReactJS-Spring-Boot-Full-Stack-App</pre>
- 
+<pre>cd SkillConnect</pre>
 
-<b>Frontend -</b>
+---
 
-Install NodeJs.v.16.13.1 /npm v.8.3.0
+<b>▶️ Frontend Setup</b>
 
-Navigate to react-frontend subfolder:
- 
-<pre>cd react-frontend</pre>
+<pre>
+cd react-frontend
+npm install
+npm start
+</pre>
 
-Install the modules
-
-<pre>npm i</pre>
-
-Start the application on local host:
-
-<pre>npm start</pre>
-
-Navigate to:
-
+Access at:
 http://localhost:4200
 
- 
-<b>Backend -</b>
-Install JDK 11.0.11
-Install docker -v 20.10.7
-Install docker-compose -v 1.8.0
+---
 
-Navigate to spring-backend subfolder:
+<b>▶️ Backend Setup</b>
 
-<pre>cd spring-backend</pre>
+<pre>
+cd spring-backend
+docker-compose up --build
+</pre>
 
-Run the project with:
+Backend runs at:
+http://localhost:8080
 
-<pre>docker-compose up --build</pre>
+---
 
+<b>📘 API Documentation</b>
 
-The project has the following endpoints:
-
-IMPORTANT: to explore api enter url:  /v3/api-docs
-
+Swagger UI:
 http://localhost:8080/swagger-ui/index.html
 
+---
 
-NOTE: Testing API 
+<b>🔑 Authentication Flow</b>
 
--/signup (create client-user) or /register (create business-user)
+- Register/Login using APIs  
+- Receive JWT token  
+- Use token to access secured endpoints  
 
--/authenticate (returns JWT authentication token)
+---
 
--use JWT token in order to authorize access to secured endpoints (click the lock icon or use the Authorize button on the upper right corner - then paste JWT Token )
+<b>⚠️ Important Notes</b>
 
-NOTE: /notification endpoint will return an internal server error if you don't specify spring.mail credentials first.
+- Do NOT commit real credentials in configuration files  
+- Use environment variables or placeholders  
+- Email functionality requires valid SMTP configuration  
+- Some features may not work without proper configuration  
 
-<pre>The backend will run on http://localhost:8080 </pre>
+---
 
-<b>Spring Mail</b>
+<b>💡 My Contribution</b>
 
-Make sure to specify a valid spring.mail.username and spring.mail.password in the application.properties file in order to be able to send an Email confirmation for updating user entries.
+This project was enhanced by me with the following improvements:
 
-IMPORTANT: if you decide not to specify mail credentials, you will get javax.mail.AuthenticationFailedException. The rest of the application should work normally despite this exception.
+- Implemented Admin Module  
+- Added Coupon & Discount System  
+- Improved backend services and APIs  
+- Updated frontend UI components  
+- Enhanced security configuration  
 
+---
 
+<b>📌 Future Enhancements</b>
+
+- Payment gateway integration  
+- Microservices architecture  
+- Real-time notifications  
+
+---
+
+<b>👩‍💻 Author</b>
+
+Shivani Yadav  
+GitHub: https://github.com/Shivaniyadav-23
